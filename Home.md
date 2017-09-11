@@ -110,7 +110,7 @@ During the closing we need to make sure to explain to people how to get to anker
 * The cloak Room should be operating 
 * The recording should be happenning and the stage is working in a way that a speaker just gets on stage and connects his/her/their computer and voala it works
 
-### During the short breaks 11:10 to 11:20, 12:00 to 12:10, 14:40 to 14:50, 15:30 to 15:40, 17:30 to 17:40
+### During the short breaks 11:10 to 11:20, 12:00 to 12:10, 14:40 to 14:50, 15:30 to 15:40, 17:20 to 17:30
 * There has to be coffee and drinks (Finger foods is a plus)
 * Slideshow of sponsors showing
 * Sponsor booths running
