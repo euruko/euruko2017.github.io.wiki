@@ -126,3 +126,17 @@ During the closing we need to make sure to explain to people how to get to anker
 * The auditorium will have the sponsors slide show
 * The catering is serving drinks and finger foods
 * The Sponsors booths are up and running
+
+# Days After Conference
+
+## Blog posts and thanks newsletter
+Writing thanks blog posts, tweets and thanks newsletter
+
+## Video editing
+Editing the talks videos and uploading them with the slides from sponsors
+
+## Collecting feedbacks
+Send out a feedback form to attendees, sponsors and speakers
+
+## Handover
+Handing over to the new team
