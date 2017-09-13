@@ -36,15 +36,15 @@ I will ping dori hopefully she will confirm soon
 
 ## Sponsors
 
-### Deliveroo Tickets problem
+### Deliveroo Tickets problem ✅ 
 
 I will send them that we can offer two tickets and they already have one more than that they have to use the normal store
 
-### Sqreen ticket problem
+### Sqreen ticket problem ✅ 
 
 We need to send him that we already used his tickets for the diversity pool
 
-### catawiki tickets problem
+### catawiki tickets problem ✅ 
 
 Rita should finalize the invoice and send it to him and they will send us the money for the three tickets
 
@@ -128,7 +128,7 @@ I need to confirm with eszter today or tomorrow
 
 ## Diversity Program
 
-### Accommodation confirmation
+### Accommodation confirmation ✅ 
 
 We should send the accommodation details and introduce the room mates to each others
 
