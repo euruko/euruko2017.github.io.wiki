@@ -2,15 +2,15 @@
 
 ### Flights and shuttle buses
 
-Tomorrow I will discuss with mahmoud how to handle the speakers move from the airport to the place and vice verca
+Now we have one of two options left
+1- Dealing with minibud 
+2- Dealing with Mahmoud that's very pricy 40 euros per trip
 
 ### From The hotel to the venue
 
-I would suggest renting a bus for both diversity and speakers back and fourth
-
+We will just let them use transportation
 ### From the hotel to the speakers Dinner
-
-???
+Speakers volunteers should pick them up and go together
 
 ### Speakers gift
 
@@ -30,10 +30,9 @@ Balo Already sent them confirmation of the accomodation and will send a newslett
 
 https://docs.google.com/a/digitalnatives.hu/document/d/1nZSm9oMWON8LNSGUKOJx38YfhGQhlTGSGswxfpKqt3c/edit?usp=sharing
 
-### MC
+### MC ✅ 
 
-I will ping dori hopefully she will confirm soon
-
+Balo is going to be the MC
 ## Sponsors
 
 ### Deliveroo Tickets problem ✅ 
@@ -48,14 +47,13 @@ We need to send him that we already used his tickets for the diversity pool
 
 Rita should finalize the invoice and send it to him and they will send us the money for the three tickets
 
-### Booth setup
+### Booth setup 
 
 Adam should confirm with the booth builders the times needed to teardown and setup and telling them that they have this space and so on
 
-### Toptal Barista
+### Toptal Barista ✅ 
 
-What are the updates on this issue?
-
+He is already in contact with david
 ### Rollup banners
 
 Zoli I need an official document with price quota for printing the rollup banner for deliveroo and we need to ask the other companies if they need us to print them anything
