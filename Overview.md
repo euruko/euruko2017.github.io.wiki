@@ -1,30 +1,26 @@
 ## Speakers
 
-### Flights and shuttle buses
+### Flights and shuttle buses 🚧 
 
-Now we have one of two options left
-1- Dealing with minibud 
-2- Dealing with Mahmoud that's very pricy 40 euros per trip
+We are discussing with Minibud to buy vouchers
 
-### From The hotel to the venue
+### Inside the city ✅ 
 
-We will just let them use transportation
-### From the hotel to the speakers Dinner
-Speakers volunteers should pick them up and go together
+They should walk and use transportation
 
-### Speakers gift
+### Speakers gift 🔴 
 
 Someone should buy this soon and it will be handed out during the dinner
 
-### Speakers Dinner 
+### Speakers Dinner 🔴 
 
 We need to book a nice place soon, I recommend something in the castle area
 
-### Accommodation
+### Accommodation ✅ 
 
 We need to pay the second installment before the 15th of september
 
-### Newsletter 
+### Newsletter ✅ 
 
 Balo Already sent them confirmation of the accomodation and will send a newsletter with more information soon you can check it here
 
@@ -47,24 +43,26 @@ We need to send him that we already used his tickets for the diversity pool
 
 Rita should finalize the invoice and send it to him and they will send us the money for the three tickets
 
-### Booth setup 
+### Booth setup 🚧 
 
 Adam should confirm with the booth builders the times needed to teardown and setup and telling them that they have this space and so on
 
 ### Toptal Barista ✅ 
 
 He is already in contact with david
+
 ### Rollup banners
+We need to send the contact details of our printing company to deliveroo as soon as possible
 
 Zoli I need an official document with price quota for printing the rollup banner for deliveroo and we need to ask the other companies if they need us to print them anything
 
-### Party flyer
+### Party flyer 🚧 
 
 We should send the party flyer to print after the 15th of september with deliveroo logo 
 
 ## Venue items
 
-### Stage
+### Stage 🚧 
 This thing is very crucial, what we need to achieve is a speaker being able to setup his machine in 2 3 mins during the break
 
 The microphones of both speaker and MC should be recorded and displayed, the stage should have astanding stage
