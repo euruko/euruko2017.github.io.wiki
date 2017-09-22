@@ -8,7 +8,7 @@ We are discussing with Minibud to buy vouchers
 
 They should walk and use transportation
 
-### Speakers gift 🔴 
+### Speakers gift ✅ 
 
 Someone should buy this soon and it will be handed out during the dinner
 
@@ -62,7 +62,7 @@ We should send the party flyer to print after the 15th of september with deliver
 
 ## Venue items
 
-### Stage 🚧 
+### Stage ✅ 
 This thing is very crucial, what we need to achieve is a speaker being able to setup his machine in 2 3 mins during the break
 
 The microphones of both speaker and MC should be recorded and displayed, the stage should have astanding stage
@@ -71,21 +71,21 @@ The projector should display the speakers computer and the camera should record 
 
 We need technicians in case of problems and in order to help speakers put their microphones and connect their computers to the staff
 
-### Screens for the back
+### Screens for the back ✅ 
 
 People sitting in the back should be able to see the speaker screen on screens or projectors on the back
 
-### Catering
+### Catering ✅ 
 
 As daniella said, as they are experts they should handle the breaks but we should keep the sponsors room as it is
 
 Also I would recommend that during the talks and shorter breaks not all the catering stations should be working
 
-### Food truck show
+### Food truck show ✅ 
 
 Any news on that matter? which restaurants will be there and so on
 
-### Registration
+### Registration 
 
 That will happen on the cloak space which will after that become a cloak space/ lost and found ran by volunteers
 
