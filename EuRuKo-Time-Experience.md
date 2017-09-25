@@ -29,7 +29,6 @@ On that day several Diversity scholarship attendees will arrive in the following
 * Karolina Malek will arrive between 2-5 pm
 * Rosa arrives at 20:25 
 * Rayta Arrives at 22:55
-* Natalie Penso will be already there from the 26th
 * If Abhijith PA Visa was accepted we will book a flight ticket to arrive that day but no details yet
 
 ## Speakers Dinner
