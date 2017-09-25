@@ -23,7 +23,6 @@ On that day several Speakers arrives in the following order:
 
 ## Arrival of Diversity
 On that day several Diversity scholarship attendees will arrive in the following order
-* Emmanuel Arrives at 7:55 (same flight with Katelyn from Istanbul if His visa was accepted - He lied about the visa)
 * Candela Arrives at 10:05
 * Dinah Shi arrives at 12:00
 * Karolina Malek will arrive between 2-5 pm
