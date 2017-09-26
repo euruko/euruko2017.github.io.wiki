@@ -1,6 +1,6 @@
 ## Speakers
 
-### Flights and shuttle buses 🚧 
+### Flights and shuttle buses ✅  
 
 We are discussing with Minibud to buy vouchers
 
@@ -12,7 +12,7 @@ They should walk and use transportation
 
 Someone should buy this soon and it will be handed out during the dinner
 
-### Speakers Dinner 🔴 
+### Speakers Dinner ✅ 
 
 We need to book a nice place soon, I recommend something in the castle area
 
@@ -43,7 +43,7 @@ We need to send him that we already used his tickets for the diversity pool
 
 Rita should finalize the invoice and send it to him and they will send us the money for the three tickets
 
-### Booth setup 🚧 
+### Booth setup ✅ 
 
 Adam should confirm with the booth builders the times needed to teardown and setup and telling them that they have this space and so on
 
@@ -51,12 +51,12 @@ Adam should confirm with the booth builders the times needed to teardown and set
 
 He is already in contact with david
 
-### Rollup banners
+### Rollup banners ✅ 
 We need to send the contact details of our printing company to deliveroo as soon as possible
 
 Zoli I need an official document with price quota for printing the rollup banner for deliveroo and we need to ask the other companies if they need us to print them anything
 
-### Party flyer 🚧 
+### Party flyer ✅ 
 
 We should send the party flyer to print after the 15th of september with deliveroo logo 
 
@@ -85,32 +85,32 @@ Also I would recommend that during the talks and shorter breaks not all the cate
 
 Any news on that matter? which restaurants will be there and so on
 
-### Registration 
+### Registration ✅ 
 
 That will happen on the cloak space which will after that become a cloak space/ lost and found ran by volunteers
 
 Gui and zoli should cooperate on doing this in a proper way that doesnt make the queue so long, but I would suggest having at least 5 or 6 volunteers on the queues
 
-### wifi setup
+### wifi setup ✅ 
 
 I would repeat here, we need two networks
 - **staff network:** That should at any price be working the whole day without any outages
 - **attendees network:** That needs a bigger bandwidth and if it went down for few mins it's alright
 
-### Auditurium chairs
+### Auditurium chairs ✅ 
 
 Let's make sure we have 710 chairs on the venue
 at the moment we have sponsors + diversity + attendees =~ 690 people with DiNa people around 10 15 more
 
-### Furniture
+### Furniture ✅ 
 
 We should have standing table accross the venue and some sofas and places to sit
 
-### Coding zone
+### Coding zone ✅ 
 
 There should be an area with lots of plugs of electricity and preferably some seats in the venue
 
-### Tent
+### Tent 
 
 In the possibility of rain they should have a tent to open on the foodtruck show
 
@@ -118,7 +118,7 @@ In the possibility of rain they should have a tent to open on the foodtruck show
 
 We should print the signs and stuff
 
-### Photography
+### Photography ✅ 
 
 I need to confirm with eszter today or tomorrow 
 
@@ -128,41 +128,41 @@ I need to confirm with eszter today or tomorrow
 
 We should send the accommodation details and introduce the room mates to each others
 
-### Donna and EMmanuel
+### Donna and EMmanuel ✅ 
 
 We should find a way to cancel Donna's flight and waiting for the quota on Emmanuel case
 
-### Natalie
+### Natalie ✅ 
 
 Adam please double check the extra luggage option and we should send her the information about her accommodation as soon as possible
 
-### Abhijinth
+### Abhijinth ✅ 
 
 His visa will probably be accepted we should find a flexible cancellation flight and book it for cost optimization
 
-### Directions guide
+### Directions guide ✅ 
 
 We should send them a way how to reach the hotel from the airport and see if any of them has a close timing to one of the speakers that they can ride the taxi with them
 
-## Tickets
+## Tickets ✅ 
 
 ### We should maybe send an email to all the attendees urging them to sell their tickets on ticketswap if they won't make it to the event
 
 ## Party
 
-### Start time
+### Start time ✅ 
 
 The party will start at 8 pm officially but people will arrive later
 
-### Pitching 
+### Pitching ✅ 
 
 The pitches of next year can be at 9:30 or 10 pm because it wont take that much time
 
-### The voting process
+### The voting process ✅ 
 
 As an idea we can still do it on the venue on the next day in case we felt its harder to do on the party venue, My idea is to announce the winner only on the closing ceremony
 
-### Drinks
+### Drinks ✅ 
 
 Let's add at least one better whiskey, vodka and maybe few cheap cocktails
 
