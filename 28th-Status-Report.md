@@ -5,7 +5,7 @@ Gui should reset his laptop and give it to the venue to test it
 # Speakers and arrivals
 
 * Anna missing her flight and rescheduling to arrive at 19:30
-* Arafat's early checkin is not possible due to the change in reservation
+* Arafat was in the hotel, scheduled to check-in at noon
 
 # Floorplan fixes:
 * The unisex toilet should be renamed to gender neutral
